@@ -1,1 +1,1 @@
-[class note 1](https://github.com/blky/seleniumPZ/wiki/Notes-1)
+wiki page
