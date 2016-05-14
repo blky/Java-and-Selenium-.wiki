@@ -1,6 +1,6 @@
 
 
-##check box 
+###check box 
     	 if (driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_chk_IndArm']")).isSelected()  == false ) {
 			 driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_chk_IndArm']")).click() ;
 		 }
@@ -8,12 +8,12 @@
 		 System.out.println(driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_chk_IndArm']")).isSelected());
 		 
 
-## drop down class, for static drop down 
+### drop down class, for static drop down 
     	Select dropdown = new Select(driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_ddl_Adult']")));
 		dropdown.selectByValue("5");
 		dropdown.selectByVisibleText("8 Adults");
 
-## web driver for all browsers:
+### web driver for all browsers:
  
  		WebDriver driver = new FirefoxDriver();
 		driver.get(baseURL );  
@@ -25,7 +25,7 @@
 		WebDriver driver = new InternetExplorerDriver();
 		driver.get(baseURL);
 
-## select by  ..
+### select by  ..
    			  driver.get(baseUrl + "/Account/login.aspx");
 			  driver.findElement(By.id("Login1_UserName")).sendKeys("csm33");
 			  driver.findElement( By.id("Login1_Password")).sendKeys("P@ssword11");
@@ -35,7 +35,7 @@
 			  select.selectByVisibleText("M14-115");
 			  
 
-## identify with specified identifier with xpath - dynamic select 
+### identify with specified identifier with xpath - dynamic select 
     		WebDriver driver = new FirefoxDriver();
 		driver.get(baseURL);
 		driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_ddl_originStation1_CTXTaction']")).click();
