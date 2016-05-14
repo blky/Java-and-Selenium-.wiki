@@ -1,5 +1,12 @@
 String baseURL = "http://spicejet.com" ;
 
+##check box 
+    	 if (driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_chk_IndArm']")).isSelected()  == false ) {
+			 driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_chk_IndArm']")).click() ;
+		 }
+		
+		 System.out.println(driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_chk_IndArm']")).isSelected());
+		 
 
 ## drop down class, for static drop down 
     	Select dropdown = new Select(driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_ddl_Adult']")));
