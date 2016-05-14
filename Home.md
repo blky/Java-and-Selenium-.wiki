@@ -1,6 +1,6 @@
 ## web driver for all browsers:
     
-WebDriver driver = new FirefoxDriver();
+   WebDriver driver = new FirefoxDriver();
 driver.get(baseURL ); 
 System.setProperty("webdriver.chrome.driver","C:\\Users\\pzheng\\eclipse\\java-mars\\eclipse\\chromedriver.exe");
 WebDriver driver2 = new ChromeDriver();
