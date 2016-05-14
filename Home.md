@@ -10,3 +10,12 @@ System.setProperty("webdriver.ie.driver", "C:\\selenium\\IEDriverServer_x64_2.53
 WebDriver driver = new InternetExplorerDriver();
 driver.get(baseURL);
     
+## select by ..
+   			  driver.get(baseUrl + "/Account/login.aspx");
+			  driver.findElement(By.id("Login1_UserName")).sendKeys("csm33");
+			  driver.findElement( By.id("Login1_Password")).sendKeys("P@ssword11");
+			  driver.findElement(By.className("dxbButton")).click();
+			  
+			  Select select = new Select(driver.findElement(By.id("ctl00_ContentPlaceHolder1_ProjectDDL"))); 
+			  select.selectByVisibleText("M14-115");
+			  
