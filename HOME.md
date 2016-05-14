@@ -19,3 +19,10 @@
 			  Select select = new Select(driver.findElement(By.id("ctl00_ContentPlaceHolder1_ProjectDDL"))); 
 			  select.selectByVisibleText("M14-115");
 			  
+
+## identify with specified identifier with xpath 
+    		WebDriver driver = new FirefoxDriver();
+		driver.get(baseURL);
+		driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_ddl_originStation1_CTXTaction']")).click();
+		driver.findElement(By.xpath("//a[@value='GOI']")).click();
+		
