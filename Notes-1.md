@@ -1,7 +1,7 @@
 String baseURL = "http://spicejet.com" ;
 
 
-##static drop down 
+## drop down class, for static drop down 
     	Select dropdown = new Select(driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_ddl_Adult']")));
 		dropdown.selectByValue("5");
 		dropdown.selectByVisibleText("8 Adults");
@@ -18,7 +18,7 @@ String baseURL = "http://spicejet.com" ;
 		WebDriver driver = new InternetExplorerDriver();
 		driver.get(baseURL);
 
-## select by ..
+## select by  ..
    			  driver.get(baseUrl + "/Account/login.aspx");
 			  driver.findElement(By.id("Login1_UserName")).sendKeys("csm33");
 			  driver.findElement( By.id("Login1_Password")).sendKeys("P@ssword11");
@@ -28,7 +28,7 @@ String baseURL = "http://spicejet.com" ;
 			  select.selectByVisibleText("M14-115");
 			  
 
-## identify with specified identifier with xpath 
+## identify with specified identifier with xpath - dynamic select 
     		WebDriver driver = new FirefoxDriver();
 		driver.get(baseURL);
 		driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_ddl_originStation1_CTXTaction']")).click();
