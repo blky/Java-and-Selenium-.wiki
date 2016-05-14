@@ -1,3 +1,8 @@
+##static drop down 
+    	Select dropdown = new Select(driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_ddl_Adult']")));
+		dropdown.selectByValue("5");
+		dropdown.selectByVisibleText("8 Adults");
+
 ## web driver for all browsers:
  
  		WebDriver driver = new FirefoxDriver();
