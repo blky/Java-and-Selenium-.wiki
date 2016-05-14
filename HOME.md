@@ -1,1 +1,1 @@
-little by little note from online class
+[class note 1](https://github.com/blky/seleniumPZ/wiki/little-by-little-notes-from-class--1)
