@@ -1,4 +1,6 @@
 String baseURL = "http://spicejet.com" ;
+WebDriver driver = new FirefoxDriver();
+driver.get(baseURL);
 
 ##check box 
     	 if (driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_chk_IndArm']")).isSelected()  == false ) {
