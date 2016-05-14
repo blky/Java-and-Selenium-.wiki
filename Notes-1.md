@@ -1,3 +1,6 @@
+String baseURL = "http://spicejet.com" ;
+
+
 ##static drop down 
     	Select dropdown = new Select(driver.findElement(By.xpath(".//*[@id='ctl00_mainContent_ddl_Adult']")));
 		dropdown.selectByValue("5");
