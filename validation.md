@@ -1,4 +1,4 @@
-### isDisplay()
+### isDisplay()  
     String baseURL="http://www.makemytrip.com/flights";
 WebDriver driver = new FirefoxDriver ();
 driver.get(baseURL);
