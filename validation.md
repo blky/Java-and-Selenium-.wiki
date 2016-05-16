@@ -1,5 +1,5 @@
 ### isDisplay()
-    	 	String baseURL="http://www.makemytrip.com/flights";
+    String baseURL="http://www.makemytrip.com/flights";
 		WebDriver driver = new FirefoxDriver ();
 		driver.get(baseURL);
 		System.out.println("before click on the multi city radion button , if isDisplay()");
@@ -12,4 +12,3 @@
 		
 		System.out.println("use size to figure out if the following item in the web page code");
 		System.out.println(driver.findElements(By.xpath("adsfsd")).size());
-		
