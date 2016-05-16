@@ -1,3 +1,12 @@
+### work on java alert
+    	String baseURL =  "http://www.tizag.com/javascriptT/javascriptalert.php" ;
+		 WebDriver driver = new FirefoxDriver();
+			driver.get(baseURL);
+			driver.findElement(By.xpath("html/body/table[3]/tbody/tr[1]/td[2]/table/tbody/tr/td/div[4]/form/input")).click(); 
+			
+			driver.switchTo().alert().accept();
+			driver.switchTo().alert().dismiss();
+
 ### radio button in  deepth 
     		int count =  driver.findElements(By.xpath("//input[@type='radio' and @name='group1' ] ")).size() ;
 		
