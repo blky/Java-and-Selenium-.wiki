@@ -1,4 +1,14 @@
 ### frame 
+
+   		WebDriver driver = new FirefoxDriver ();
+		driver.get("https://netbanking.hdfcbank.com/netbanking/");
+		
+		//System.out.println(driver.getPageSource());
+		
+		driver.switchTo().frame(1);
+	    driver.findElement(By.className("input_password")).sendKeys("test test ");;
+		//driver.findElement(By.xpath("//*[contains(@class, 'input_password')]")).sendKeys("testsetset ");
+		
     
 ### get source code of the page 
 easier to find out if a page is using frame , by search keywords iframe or frameset
