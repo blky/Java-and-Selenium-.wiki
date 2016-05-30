@@ -8,11 +8,7 @@
 		driver.findElement(By.xpath(".//*[@id='m_rtxtEmail1']")).sendKeys("aa");
 		
 		By myBy = By.xpath(".//*[@id='m_frmRegister']/div[1]/ul/li[2]/pERR");
-		
-//		WebDriverWait wdw = new WebDriverWait(driver,5);
-//		wdw.until(ExpectedConditions.visibilityOfElementLocated(myBy)); 
-//		driver.findElement(myBy).click();
-	
+ 
 		try {
 			driver.findElement(myBy).click();
 			System.out.println("found and click");
