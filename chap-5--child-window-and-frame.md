@@ -1,3 +1,46 @@
+### dynamic frame handling 
+    
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		WebDriver driver = new FirefoxDriver();
+		//driver.get("https://fantasycricket.dream11.com/");
+		driver.get("https://netbanking.hdfcbank.com/netbanking/");
+		By myBy = By.xpath(".//input[@class='input_password']");
+		
+		int iframeID = findElementInFrame(driver, myBy ) ;	
+		
+		if (iframeID == -1) {
+			System.out.println("not found ");
+		}  else {
+			driver.switchTo().frame(iframeID);
+			System.out.println( " found is frame, and isdisplay () is " + driver.findElement(myBy).isDisplayed());
+			driver.findElement(myBy).sendKeys(" test test " );
+		}
+		
+	}
+
+	public static int findElementInFrame(WebDriver driver, By by) {
+		
+		int fi = -1;
+		int count=  driver.findElements(By.tagName("frame")).size();		
+		System.out.println("total frame size " + count);
+		for (  int i = 0 ; i <  count ; i++) {
+			driver.switchTo().frame(i);
+			System.out.println("search in ..." + i);
+			if ( driver.findElements(by).size() > 0 ) {
+				System.out.println("found it in frame" + i);	
+				fi =i;
+				break;				
+			}else {
+				System.out.println("keep looking");
+			}
+			
+		}
+		driver.switchTo().defaultContent();		
+		return fi;
+		
+				
+	}
 ### frame 
     		WebDriver driver = new FirefoxDriver ();
 		driver.get("https://netbanking.hdfcbank.com/netbanking/");
