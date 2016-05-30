@@ -1,3 +1,13 @@
+###conditional wait 
+    		WebDriver driver = new FirefoxDriver();
+		driver.get("https://fantasycricket.dream11.com/"); 
+		
+		By myBy = By.xpath(".//*[@id='m_txtEmailId']");
+		WebDriverWait wdw = new WebDriverWait(driver,5);
+		wdw.until(ExpectedConditions.visibilityOfElementLocated(myBy));\
+		driver.findElement(myBy);
+		
+
 ### dynamic frame handling 
     
 	public static void main(String[] args) {
