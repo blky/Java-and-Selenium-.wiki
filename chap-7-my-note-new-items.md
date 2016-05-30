@@ -19,5 +19,3 @@
 			System.out.println("not showed");
 		}
 	}
-
-}
