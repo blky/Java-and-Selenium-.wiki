@@ -1,5 +1,5 @@
-Junit annotation methods 
-   
+##Junit annotation methods 
+###Junit suite
     	import org.junit.runner.RunWith;
 	import org.junit.runners.Suite;
 	import org.junit.runners.Suite.SuiteClasses;
@@ -12,3 +12,70 @@ Junit annotation methods
 	}
 
 
+### juint test and class
+    import org.junit.After;
+import org.junit.AfterClass;
+import org.junit.Assume;
+import org.junit.Before;
+import org.junit.BeforeClass;
+import org.junit.Ignore;
+import org.junit.Test;
+
+public class testingJunit {
+
+	public static boolean dbConnection(){
+		return true ;
+	}
+	
+	public static boolean valiatingLink(){
+		return false ;
+	}
+	
+	@BeforeClass
+	public static void setupMethod () {
+		System.out.println("testingJunit class Setup method");
+		Assume.assumeTrue(dbConnection()) ;
+	}
+
+	
+	@Before
+	public void testOpenConnection(){
+		System.out.println("Opening firefox driver ");
+		
+	}
+	
+	@Test
+	public void testNavigation(){
+		System.out.println(" test 1 Opening web site");		
+		
+	}
+		
+	//@Ignore
+	@Test
+	public void testLoginDetails(){
+		System.out.println("test 2 login in detail ");		
+	}
+	
+	@After
+	public void closeBrowser () {
+		System.out.println("closing browser");
+		System.out.println();
+		
+	}
+	
+	
+	@Test 
+	public void testLink () {
+		System.out.println("validating link");
+		Assume.assumeTrue(valiatingLink()) ;
+		
+	}
+	
+	
+	@AfterClass 
+	public static  void setdown() {
+		System.out.println("testJunit class shut down ");
+		System.out.println();
+	}
+	
+}
