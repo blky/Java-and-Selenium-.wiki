@@ -16,16 +16,19 @@
     	Assert.assertEquals(true, false);
 
 ### juint test and class
+ 
 
     import org.junit.After;
-    import org.junit.AfterClass;
-     import org.junit.Assume;
-    import org.junit.Before;
-    import org.junit.BeforeClass;
-    import org.junit.Ignore;
-    import org.junit.Test;
+import org.junit.AfterClass;
+import org.junit.Assume;
+import org.junit.Before;
+import org.junit.BeforeClass;
+import org.junit.Ignore;
+import org.junit.Test;
 
-    public class testingJunit {
+import junit.framework.Assert;
+
+public class testingJunit {
 
 	public static boolean dbConnection(){
 		return true ;
@@ -52,6 +55,13 @@
 	public void testNavigation(){
 		System.out.println(" test 1 Opening web site");		
 		
+		try {
+
+			Assert.assertEquals(true, false);
+		} catch(Throwable t) {
+			System.out.print("error caught");
+		}
+		System.out.println("test done");
 	}
 		
 	//@Ignore
