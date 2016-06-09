@@ -19,16 +19,16 @@
  
 
     import org.junit.After;
-   import org.junit.AfterClass;
-   import org.junit.Assume;
-   import org.junit.Before;
-   import org.junit.BeforeClass;
-   import org.junit.Ignore;
-   import org.junit.Test;
+    import org.junit.AfterClass;
+    import org.junit.Assume;
+    import org.junit.Before;
+    import org.junit.BeforeClass;
+    import org.junit.Ignore;
+    import org.junit.Test;
 
-import junit.framework.Assert;
+    import junit.framework.Assert;
 
-public class testingJunit {
+    public class testingJunit {
 
 	public static boolean dbConnection(){
 		return true ;
