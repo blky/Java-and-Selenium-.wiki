@@ -25,7 +25,7 @@
     import org.junit.Ignore;
     import org.junit.Test;
 
-public class testingJunit {
+    public class testingJunit {
 
 	public static boolean dbConnection(){
 		return true ;
