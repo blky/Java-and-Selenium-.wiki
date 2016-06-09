@@ -11,6 +11,9 @@
 		
 	}
 
+### JUnit assert for test result 
+
+    	Assert.assertEquals(true, false);
 
 ### juint test and class
     import org.junit.After;
