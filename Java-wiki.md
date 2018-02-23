@@ -1,5 +1,10 @@
 Java WiKi
 =================
+
+http://www.cafeaulait.org/course/week2/index.html
+
+https://www.javatpoint.com/corejava-interview-questions
+
 http://mindprod.com/jgloss/jcheat.html
 
 https://gist.github.com/TSiege/cbb0507082bb18ff7e4b
