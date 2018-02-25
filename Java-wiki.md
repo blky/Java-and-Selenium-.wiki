@@ -1,5 +1,7 @@
 Java WiKi
 =================
+https://www.jetbrains.com/idea/download/#section=windows
+
 http://www.lintcode.com
 
 http://www.cafeaulait.org/course/week2/index.html
