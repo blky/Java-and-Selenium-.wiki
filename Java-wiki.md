@@ -2,6 +2,7 @@ Java WiKi
 =================
 
 ![](https://i.stack.imgur.com/ExkwO.png)
+
 https://docs.oracle.com/javase/tutorial/java/IandI/createinterface.html
 
 https://www.jetbrains.com/idea/download/#section=windows
