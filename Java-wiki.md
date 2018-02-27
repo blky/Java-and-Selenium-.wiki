@@ -10,7 +10,9 @@ https://docs.oracle.com/javase/tutorial/java/IandI/createinterface.html
 
 https://www.jetbrains.com/idea/download/#section=windows
 
-http://www.lintcode.com
+http://www.lintcode.com   
+
+http://www.lintcode.com/problem/
 
 http://www.cafeaulait.org/course/week2/index.html
 
