@@ -1,5 +1,6 @@
 Java WiKi
 =================
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj89b268MTZAhVSKqwKHcdXAeYQjRwIBw&url=https%3A%2F%2Fstackoverflow.com%2Fquestions%2F742341%2Fdifference-between-abstraction-and-encapsulation%2F25577752&psig=AOvVaw2ntTM9n1O_aRBlMETtpMIn&ust=1519778695658719)
 
 ![](https://i.stack.imgur.com/pghvG.jpg)
 
