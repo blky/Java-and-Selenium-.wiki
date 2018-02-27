@@ -3,7 +3,6 @@ sorting
 http://www.java2novice.com/java-sorting-algorithms/
 
 time measure --
-
 long startTime = System.nanoTime();
 methodToTime();
 long endTime = System.nanoTime();
