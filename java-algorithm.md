@@ -14,9 +14,10 @@ Sorting algorithms
     http://www.java2novice.com/java-sorting-algorithms/ 
 
 -- 5 different sort algorithm explanation with codes
+
     https://www.cs.cmu.edu/~adamchik/15-121/lectures/Sorting%20Algorithms/sorting.html
  
--- different search algrotihms with solid examples
+-- different search algorithms with solid examples
 
 Timing code in Java
 
